@@ -1,0 +1,8 @@
+.root { -fx-base: #2b2442; -fx-background: #1d1830; -fx-control-inner-background: #2b2442;
+    -fx-accent: #c2417f; -fx-focus-color: #ff8fc0; -fx-font-size: 13px; }
+.titulo { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #ff8fc0; }
+.subtitulo { -fx-font-weight: bold; -fx-text-fill: #8fe3f0; }
+.button { -fx-background-color: #4a3d73; -fx-text-fill: white; -fx-background-radius: 6; }
+.button:default { -fx-background-color: #c2417f; }
+.button:hover { -fx-background-color: #6a58a3; }
+.button:focus { -fx-border-color: #ff8fc0; -fx-border-radius: 6; }

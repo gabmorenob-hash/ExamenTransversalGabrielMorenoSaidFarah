@@ -26,8 +26,8 @@ public class Pelicula extends Obra implements Destacable {
         this.duracion = duracion;
     }
     public void setAnio(int anio) {
-        if (1960 < 0||anio > 2027){
-            throw new IllegalArgumentException("Año no valido");
+        if (anio < 1960 || anio > 2027) {
+            throw new IllegalArgumentException("El año debe estar entre 1960 y 2027");
         }
         this.anio = anio;
     }
@@ -36,7 +36,7 @@ public class Pelicula extends Obra implements Destacable {
     //Metodos
     @Override
     public String getTipo() {
-        return "pelicula";
+        return "Pelicula";
     }
     @Override
     public double  calcularDuracion(){

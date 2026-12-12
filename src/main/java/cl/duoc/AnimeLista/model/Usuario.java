@@ -1,5 +1,6 @@
 package cl.duoc.AnimeLista.model;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class Usuario {
@@ -8,8 +9,7 @@ public class Usuario {
     private String alias;
     private String contrasena;
     private double limiteMinutos;
-    private List<Obra> obras;
-
+    private List<Obra> obras = new ArrayList<>();
 
     //Getters
     public int getId() {
@@ -45,6 +45,7 @@ public class Usuario {
         if (contrasena.length() < 8 || contrasena.trim().isEmpty() || contrasena.length() > 15){
             throw new IllegalArgumentException("contraseña invalida");
         }
+        this.contrasena = contrasena;
     }
     public void setLimiteMinutos(double limiteMinutos) {
         if (limiteMinutos < 0 || limiteMinutos > 1000){
@@ -53,6 +54,9 @@ public class Usuario {
         this.limiteMinutos = limiteMinutos;
     }
     public void setObras(List<Obra> obras) {
+        if (obras == null) {
+            throw new IllegalArgumentException("La lista de obras no puede estar vacía");
+        }
         this.obras = obras;
     }
 

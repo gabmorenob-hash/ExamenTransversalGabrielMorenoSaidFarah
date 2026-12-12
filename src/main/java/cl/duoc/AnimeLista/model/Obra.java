@@ -45,9 +45,9 @@ public abstract class Obra {
         }
         this.id = id;
     }
-    public void setCodigo(String codigo) {
-        if (codigo == null || codigo.trim().isEmpty()){
-            throw new IllegalArgumentException("Codigo invalido");
+    private void setCodigo(String codigo) {
+        if (codigo == null || !codigo.matches("ANM-\\d{4}")) {
+            throw new IllegalArgumentException("El código debe tener el formato ANM-####, por ejemplo ANM-0001");
         }
         this.codigo = codigo;
     }

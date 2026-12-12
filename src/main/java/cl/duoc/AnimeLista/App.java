@@ -14,7 +14,7 @@ import java.net.URL;
  */
 public class App extends Application {
     private static final String VISTA = "/cl/duoc/AnimeLista/view/main-view.fxml";
-    private static final String CSS = "";
+    private static final String CSS = "/cl/duoc/AnimeLista/view/estilos.css";
     @Override
     public void start(Stage stage) throws IOException {
         // FXMLLoader transforma el FXML en los controles gráficos.
@@ -31,7 +31,7 @@ public class App extends Application {
             escena.getStylesheets().add(urlCss.toExternalForm());
         }
 
-        stage.setTitle("BRISA MARINA");
+        stage.setTitle("AniTrack");
         stage.setScene(escena);
         stage.show();
     }
