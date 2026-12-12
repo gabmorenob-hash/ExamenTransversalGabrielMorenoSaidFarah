@@ -13,7 +13,7 @@ import java.net.URL;
  * Carga la ventana principal definida en main-view.fxml.
  */
 public class App extends Application {
-    private static final String VISTA = "/cl/duoc/AnimeLista/main-view.fxml";
+    private static final String VISTA = "/cl/duoc/AnimeLista/login-view.fxml";
     private static final String CSS = "/cl/duoc/AnimeLista/estilos.css";
     @Override
     public void start(Stage stage) throws IOException {
