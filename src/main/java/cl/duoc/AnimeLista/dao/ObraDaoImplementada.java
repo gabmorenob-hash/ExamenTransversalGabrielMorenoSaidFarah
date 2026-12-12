@@ -9,7 +9,7 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class ObraDaoImplemntada implements ObraDao{
+public class ObraDaoImplementada implements ObraDao{
     private static final int TIPO_ANIME = 1;
     private static final int TIPO_PELICULA = 2;
 

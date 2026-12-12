@@ -10,7 +10,7 @@ import javafx.scene.control.*;
 
 public class MainController {
 
-    private final ObraDao obraDao = new ObraDaoImplemntada();
+    private final ObraDao obraDao = new ObraDaoImplementada();
     private final UsuarioDao usuarioDao = new UsuarioDaoImplementada();
 
     @FXML private ComboBox<String> cbUsuario, cbTipo, cbGenero;
