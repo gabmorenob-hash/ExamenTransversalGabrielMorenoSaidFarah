@@ -5,11 +5,14 @@ USE anitrack;
 
 CREATE TABLE usuario (
                          id              INT           NOT NULL AUTO_INCREMENT,
-                         alias           VARCHAR(30)   NOT NULL,
+                         alias           VARCHAR(15)   NOT NULL,
                          contrasena      VARCHAR(15)   NOT NULL,
-                         limite_minutos  DECIMAL(7,2)  NOT NULL,
+                         limite_minutos  DOUBLE        NOT NULL,
                          CONSTRAINT usuario_pk PRIMARY KEY (id),
-                         CONSTRAINT usuario_alias_un UNIQUE (alias)
+                         CONSTRAINT usuario_alias_un UNIQUE (alias),
+                         CONSTRAINT ck_usuario_alias_len CHECK (CHAR_LENGTH(alias) BETWEEN 4 AND 15),
+                         CONSTRAINT ck_usuario_pass_len CHECK (CHAR_LENGTH(contrasena) BETWEEN 8 AND 15),
+                         CONSTRAINT ck_usuario_limite CHECK (limite_minutos > 0 AND limite_minutos <= 1000)
 );
 
 CREATE TABLE tipo_obra (
