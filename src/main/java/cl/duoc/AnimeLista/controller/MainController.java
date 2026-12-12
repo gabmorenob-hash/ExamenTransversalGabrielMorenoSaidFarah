@@ -25,6 +25,21 @@ public class MainController {
     private Usuario usuario;
     private Obra enEdicion;
 
+
+
+
+    public void setUsuario(Usuario usuario) {
+        this.usuario = usuario;
+        cbUsuario.setValue(usuario.getAlias());
+        cbUsuario.setDisable(true);
+        try {
+            cargarTabla();
+        } catch (PersistenciaException e) {
+            mostrar(e.getMessage());
+        }
+    }
+
+
     @FXML
     private void initialize() {
         cbTipo.setItems(FXCollections.observableArrayList("Anime", "Pelicula"));
@@ -43,19 +58,7 @@ public class MainController {
 
         limpiarFormulario();
 
-        // hay que reemplazsar esto cuando hagamos la vista del login creo yo 💥💥💥⛔⛔⛔
-        try {
-            usuario = usuarioDao.iniciarSesion("sakura_demo", "demo12345");
-            if (usuario == null) {
-                mostrar("No se encontró el usuario de prueba.");
-                return;
-            }
-            cbUsuario.setValue(usuario.getAlias());
-            cbUsuario.setDisable(true);
-            cargarTabla();
-        } catch (PersistenciaException e) {
-            mostrar(e.getMessage());
-        }
+
     }
 
     @FXML

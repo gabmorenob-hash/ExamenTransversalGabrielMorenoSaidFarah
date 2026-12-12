@@ -65,6 +65,9 @@ public class LoginController {
         FXMLLoader loader = new FXMLLoader(urlVista);
         Parent raiz = loader.load();
 
+        MainController mainController = loader.getController();
+        mainController.setUsuario(usuario);
+
         Scene escena = new Scene(raiz);
         URL urlCss = getClass().getResource(CSS);
         if (urlCss != null) {
