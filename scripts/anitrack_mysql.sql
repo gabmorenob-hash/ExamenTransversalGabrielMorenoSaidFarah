@@ -8,7 +8,7 @@ CREATE TABLE usuario (
                          alias           VARCHAR(30)   NOT NULL,
                          contrasena      VARCHAR(15)   NOT NULL,
                          limite_minutos  DECIMAL(7,2)  NOT NULL,
-                         CONSTRAINT usuario_pk PRIMARY KEY (id) ON DELETE CASCADE,
+                         CONSTRAINT usuario_pk PRIMARY KEY (id),
                          CONSTRAINT usuario_alias_un UNIQUE (alias)
 );
 
