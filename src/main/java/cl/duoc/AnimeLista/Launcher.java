@@ -1,6 +1,7 @@
-package cl.duoc.brisamarina;
+package cl.duoc.AnimeLista;
 
 
+import cl.duoc.AnimeLista.App;
 
 /**
  * Punto de entrada de la aplicación. Ejecuta esta clase para iniciar Brisa Marina.
