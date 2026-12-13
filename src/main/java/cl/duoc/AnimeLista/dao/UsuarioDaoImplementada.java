@@ -29,8 +29,6 @@ public class UsuarioDaoImplementada implements UsuarioDao{
                     usuario.setContrasena(rs.getString("contrasena"));
                     usuario.setLimiteMinutos(rs.getDouble("limite_minutos"));
 
-                    // Cuando tengas ObraDao listo, aquí cargas su lista:
-                    // usuario.setObras(obraDao.obtenerPorUsuario(usuario.getId()));
                     return usuario;
                 }
                 return null;

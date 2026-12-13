@@ -75,12 +75,7 @@ public class Usuario {
         }
         return (calcularMinutosTotales() + obra.calcularDuracion()) <= limiteMinutos;
     }
-    public void agregarObra(Obra obra) {
-        if (!puedeAgregarObra(obra)) {
-            throw new IllegalStateException("Se supera el limite de minutos del usuario");
-        }
-        obras.add(obra);
-    }
+
 
 
 }

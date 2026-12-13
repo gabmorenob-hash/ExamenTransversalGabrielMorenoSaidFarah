@@ -54,7 +54,7 @@ public class ObraDaoImplementada implements ObraDao{
         }
     }
 
-    /** Reconstruye una fila del ResultSet como Anime o Pelicula, con su id. */
+
     private Obra crearDesdeFila(ResultSet rs) throws SQLException {
         int idTipo = rs.getInt("id_tipo");
         String codigo = rs.getString("codigo");
